@@ -1,0 +1,14 @@
+/Users/jostinmartinez/RiderProjects/El Sistema de Bella Napoli/El Sistema de Bella Napoli/bin/Debug/net8.0/El Sistema de Bella Napoli
+/Users/jostinmartinez/RiderProjects/El Sistema de Bella Napoli/El Sistema de Bella Napoli/bin/Debug/net8.0/El Sistema de Bella Napoli.deps.json
+/Users/jostinmartinez/RiderProjects/El Sistema de Bella Napoli/El Sistema de Bella Napoli/bin/Debug/net8.0/El Sistema de Bella Napoli.runtimeconfig.json
+/Users/jostinmartinez/RiderProjects/El Sistema de Bella Napoli/El Sistema de Bella Napoli/bin/Debug/net8.0/El Sistema de Bella Napoli.dll
+/Users/jostinmartinez/RiderProjects/El Sistema de Bella Napoli/El Sistema de Bella Napoli/bin/Debug/net8.0/El Sistema de Bella Napoli.pdb
+/Users/jostinmartinez/RiderProjects/El Sistema de Bella Napoli/El Sistema de Bella Napoli/obj/Debug/net8.0/El Sistema de Bella Napoli.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jostinmartinez/RiderProjects/El Sistema de Bella Napoli/El Sistema de Bella Napoli/obj/Debug/net8.0/El Sistema de Bella Napoli.AssemblyInfoInputs.cache
+/Users/jostinmartinez/RiderProjects/El Sistema de Bella Napoli/El Sistema de Bella Napoli/obj/Debug/net8.0/El Sistema de Bella Napoli.AssemblyInfo.cs
+/Users/jostinmartinez/RiderProjects/El Sistema de Bella Napoli/El Sistema de Bella Napoli/obj/Debug/net8.0/El Sistema de Bella Napoli.csproj.CoreCompileInputs.cache
+/Users/jostinmartinez/RiderProjects/El Sistema de Bella Napoli/El Sistema de Bella Napoli/obj/Debug/net8.0/El Sistema de Bella Napoli.dll
+/Users/jostinmartinez/RiderProjects/El Sistema de Bella Napoli/El Sistema de Bella Napoli/obj/Debug/net8.0/refint/El Sistema de Bella Napoli.dll
+/Users/jostinmartinez/RiderProjects/El Sistema de Bella Napoli/El Sistema de Bella Napoli/obj/Debug/net8.0/El Sistema de Bella Napoli.pdb
+/Users/jostinmartinez/RiderProjects/El Sistema de Bella Napoli/El Sistema de Bella Napoli/obj/Debug/net8.0/El Sistema de Bella Napoli.genruntimeconfig.cache
+/Users/jostinmartinez/RiderProjects/El Sistema de Bella Napoli/El Sistema de Bella Napoli/obj/Debug/net8.0/ref/El Sistema de Bella Napoli.dll
